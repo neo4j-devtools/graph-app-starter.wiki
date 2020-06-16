@@ -21,3 +21,11 @@ interface MetricsProperties {
     [key: string]: string | number | Date | boolean;
 }
 ```
+
+Which can be used from the Development App's javascript console as:
+```
+neo4jDesktopApi.sendMetrics("demo","something", {k:'v'})
+
+```
+
+That call will post an event named `DESKTOP_DEVELOPMENT_APP-demo-something`. The `DESKTOP_DEVELOPMENT_APP` is automatically prepended to the category and label.
