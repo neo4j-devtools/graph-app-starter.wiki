@@ -24,13 +24,16 @@ interface MetricsProperties {
 
 Which can be used from the Development App's javascript console as:
 ```
-neo4jDesktopApi.sendMetrics("a_demo","of_something", {k:'v'})
+neo4jDesktopApi.sendMetrics("a_demo","just_happened", {k:'v'})
 
 ```
 
-That call will post an event named `DESKTOP_DEVELOPMENT_APP:a_demo-of_something`. The `DESKTOP_DEVELOPMENT_APP` is automatically prepended to the category and label. 
+That call will post an event named `DESKTOP_DEVELOPMENT_APP:a_demo-just_happened`. The `DESKTOP_DEVELOPMENT_APP` is automatically prepended to the category and label. 
 
 A few things to note:
 
 - the app-id is often kebab-cased, so the event name uses `:` to separate it
 - the category and label are separated by a `-`, so they each should be snake_cased
+- the category is usually a noun indicating the scope or actor of the event
+- the label is usually a verb indicating what happened
+
