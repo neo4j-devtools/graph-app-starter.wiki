@@ -28,4 +28,9 @@ neo4jDesktopApi.sendMetrics("demo","something", {k:'v'})
 
 ```
 
-That call will post an event named `DESKTOP_DEVELOPMENT_APP-demo-something`. The `DESKTOP_DEVELOPMENT_APP` is automatically prepended to the category and label.
+That call will post an event named `DESKTOP_DEVELOPMENT_APP:demo-something`. The `DESKTOP_DEVELOPMENT_APP` is automatically prepended to the category and label. 
+
+A few things to note:
+
+- the app-id is often kebab-cased, so the event name uses `:` to separate it
+- the category and label are separated by a `-`, so they each should be snake_cased
