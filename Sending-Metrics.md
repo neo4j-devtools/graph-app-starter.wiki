@@ -14,3 +14,10 @@ The js-doc for sending metrics:
      */
     public async sendMetrics(category: string, label: string, properties: MetricsProperties) {}
 ```
+
+Where `MetricsProperties` looks like:
+```
+interface MetricsProperties {
+    [key: string]: string | number | Date | boolean;
+}
+```
